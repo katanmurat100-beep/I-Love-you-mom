@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mom!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Happy Birthday Mom! 🎉</h1>
+    <p>gratulerer med dagen den beste mammaen elsker deg</p>
+    
+    <div class="buttons-container">
+        <div class="rarity common">
+            <div class="button" onclick="selectRarity('common')">
+                <div class="circle"></div>
+            </div>
+            <span class="label">Common</span>
+        </div>
+        <div class="rarity uncommon">
+            <div class="button" onclick="selectRarity('uncommon')">
+                <div class="circle"></div>
+            </div>
+            <span class="label">Uncommon</span>
+        </div>
+        <div class="rarity epic">
+            <div class="button" onclick="selectRarity('epic')">
+                <div class="circle"></div>
+            </div>
+            <span class="label">Epic</span>
+        </div>
+        <div class="rarity legendary">
+            <div class="button" onclick="selectRarity('legendary')">
+                <div class="circle"></div>
+            </div>
+            <span class="label">Legendary</span>
+        </div>
+        <div class="rarity mystery">
+            <div class="button" onclick="selectRarity('mystery')">
+                <div class="circle"></div>
+            </div>
+            <span class="label">???</span>
+        </div>
+    </div>
+    
+    <div class="celebration" id="celebration">
+        <div class="cake">🎂</div>
+        <div class="emojis">
+            <span>🎉</span>
+            <span>❤️</span>
+            <span>🎈</span>
+            <span>🌟</span>
+            <span>😊</span>
+            <span>🥳</span>
+            <span>🎁</span>
+            <span>💖</span>
+            <span>🌈</span>
+            <span>✨</span>
+        </div>
+        <div class="special-message" id="specialMessage">
+            Du er den beste mammaen i verden! Jeg elsker deg så mye! ❤️🎂
+        </div>
+    </div>
+    
+    <div class="qr-container">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://example.com" alt="QR Code" id="qrCode">
+        <div class="cake-overlay">🎂</div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
